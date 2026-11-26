@@ -16,8 +16,8 @@
   <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
     <h1 class="text-2xl">Greenden</h1>
 
-    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-      class="size-6 w-5 md:hidden">
+    <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+      class="size-6 w-5 md:hidden cursor-pointer">
       <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5 " />
     </svg>
 
@@ -38,107 +38,131 @@
     </ul>
   </nav>
 
+  <!-- Side navbar -->
+
+  <section id="sidenav" class="bg-green-100 fixed z-20 top-0 transition-All duration-1000" style="width: 50%; height: 100vh; right: -50%;">
+
+    <div class="text-right p-5">
+      <p id="closenav" class="inline cursor-pointer">X</p>
+    </div>
+
+    <ul class="flex flex-col gap-10 items-center text-gray-600">
+
+      <li>
+        <a class="hover:underline hover:text-black" href="#">Home</a>
+      </li>
+
+      <li>
+        <a class="hover:underline hover:text-black" href="product.html">Product</a>
+      </li>
+
+      <li>
+        <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+      </li>
+    </ul>
+  </section>
+
   <!-- Our products -->
 
   <section class="p-4 text-center">
     <h1 class="text-3xl font-bold mt-5">Our products</h1>
-        <input type="text" class="border border-gray-400 p-2 m-3" style="width:80%;" placeholder="Search our products...">
+        <input id="search" type="text" class="border border-gray-400 p-2 m-3" style="width:80%;" placeholder="Search our products...">
 
 
-    <div class="grid grid-cols-2 mt-5 gap-5 md:grid-cols-4">
+    <div id="product-container" class="grid grid-cols-2 mt-5 gap-5 md:grid-cols-4">
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-1.png" alt="">
-        <p>Rose Plant</p>
+        <h1>Pink Chrysanthemum</h1>
         <p>$30</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-2.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Sunflower</h1>
+        <p>$40</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-3.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Pink Spray Rose</h1>
+        <p>$35</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-4.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Pampas Grass</h1>
+        <p>$40</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-5.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Waxflower</h1>
+        <p>$50</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-6.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Static Flower</h1>
+        <p>$20</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-7.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Daffodil</h1>
+        <p>$29</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-8.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Alstroemeria</h1>
+        <p>$49</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-9.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Miniture Rose Plant</h1>
+        <p>$29</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-10.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Jonquil</h1>
+        <p>$25</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-11.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Blue Lobelia</h1>
+        <p>$45</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-12.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Orchid Plant</h1>
+        <p>$28</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-13.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Lemon Plant</h1>
+        <p>$35</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-14.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Monstera Plant</h1>
+        <p>$38</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-15.png" alt="">
-        <p>Rose Plant</p>
-        <p>$30</p>
+        <h1>Kalanchoe Plant</h1>
+        <p>$49</p>
       </div>
 
       <div>
         <img class="inline hover:shadow-xl transform hover:-translate-y-2" src="./images/pot-16.png" alt="">
-        <p>Rose Plant</p>
+        <h1>Mixed Plant</h1>
         <p>$30</p>
       </div>
 
@@ -153,6 +177,8 @@
     <p>@ 2021 Greenden.com</p>
 
   </section>
+
+  <script src="product.js"></script>
   
 </body>
 </html>
